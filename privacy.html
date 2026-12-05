@@ -1,0 +1,113 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Privacy Policy — SheetSnap</title>
+  <meta name="description" content="SheetSnap Privacy Policy — 100% local in-browser table extraction with zero tracking or webpage data uploads.">
+  <link rel="icon" type="image/png" href="assets/icon128.png">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="nav">
+    <div class="wrap nav-inner">
+      <a class="brand" href="index.html">
+        <img src="assets/icon128.png" alt="SheetSnap logo">
+        <span>SheetSnap</span>
+      </a>
+      <nav class="nav-links">
+        <a href="index.html">Home</a>
+        <a href="terms.html">Terms &amp; Refunds</a>
+        <a href="mailto:rodriguezmark321@outlook.com">Support</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="doc">
+    <div class="wrap-narrow">
+      <h1>Privacy Policy</h1>
+      <p class="meta">Effective Date: December 5, 2026 · Last Updated: December 5, 2026</p>
+
+      <div class="callout">
+        <strong>Plain-English Summary:</strong> SheetSnap processes 100% of webpage tables and exported files locally inside your Chrome browser. We do not collect, transmit, sell, or log your browsing history, webpage content, or exported spreadsheets.
+      </div>
+
+      <h2>1. Data We Do Not Collect</h2>
+      <p>SheetSnap is designed to operate completely locally on your device. When you use SheetSnap:</p>
+      <ul>
+        <li><strong>No webpage content is uploaded:</strong> HTML tables, ARIA grids, and visually picked lists are parsed exclusively in memory in your browser and exported directly to your clipboard or local downloads folder.</li>
+        <li><strong>No browsing history or analytics:</strong> SheetSnap contains zero analytics SDKs, telemetry beacons, advertising trackers, or background scrapers.</li>
+        <li><strong>No Google account OAuth:</strong> Exporting to Google Sheets copies tab-separated values to your local clipboard and opens <code>https://sheets.new</code> so you can paste directly — SheetSnap never accesses your Google Drive or Google account.</li>
+      </ul>
+
+      <h2>2. Data Stored Locally on Your Device</h2>
+      <p>SheetSnap uses Chrome's <code>chrome.storage.local</code> API strictly on your local device to save your preferences:</p>
+      <ul>
+        <li><code>sheetsnap_theme_v1</code> — Your preferred UI theme (Dark or Light mode).</li>
+        <li><code>sheetsnap_recipes_v1</code> — Saved domain portal recipes (column names, order, hidden columns, cleaning toggles, and optional filename templates) that you explicitly create.</li>
+        <li><code>sheetsnap_license_v1</code> — Your optional SheetSnap Pro activation status and license key if you upgrade to Pro.</li>
+      </ul>
+      <p>You can delete all locally stored data at any time by deleting recipes in the extension or uninstalling SheetSnap from Chrome.</p>
+
+      <h2>3. Optional SheetSnap Pro Billing &amp; License Validation</h2>
+      <p>SheetSnap Free requires no account, email, or network calls. If you optionally purchase <strong>SheetSnap Pro</strong>:</p>
+      <ul>
+        <li>Checkout, invoicing, and payment processing are handled externally by <strong>Polar Software Inc. (Polar.sh)</strong> acting as our Merchant of Record. SheetSnap never sees or stores your payment card details.</li>
+        <li>When you paste a SheetSnap Pro license key inside the extension and click <strong>Activate</strong>, the extension sends only the license key string and our public Polar organization identifier to Polar's HTTPS validation API (<code>https://api.polar.sh/v1/customer-portal/license-keys/validate</code>) solely to verify that the license key is active and valid. No webpage content, URLs, or personal browsing data are included in that request.</li>
+      </ul>
+
+      <h2>4. Chrome Extension Permissions Explained</h2>
+      <table>
+        <thead>
+          <tr>
+            <th>Permission</th>
+            <th>Why SheetSnap Needs It</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td><code>activeTab</code> &amp; <code>scripting</code></td>
+            <td>Injects SheetSnap's bundled local extractor script into the active tab strictly on demand when you open the floating popup, Side Panel, or Expanded Studio.</td>
+          </tr>
+          <tr>
+            <td><code>tabs</code> &amp; <code>http://*/*</code>, <code>https://*/*</code></td>
+            <td>Allows the open Side Panel to automatically refresh detected tables when you switch tabs or paginate across arbitrary websites, highlight tables on hover, run the visual list picker, and observe Watch Scroll updates without repeated toolbar clicks. Nothing runs on closed tabs.</td>
+          </tr>
+          <tr>
+            <td><code>sidePanel</code></td>
+            <td>Renders SheetSnap's live table cleaning and export studio in Chrome's native Side Panel alongside webpages.</td>
+          </tr>
+          <tr>
+            <td><code>storage</code></td>
+            <td>Saves your theme preference, saved portal recipes, and optional Pro license key locally on your device.</td>
+          </tr>
+          <tr>
+            <td><code>contextMenus</code></td>
+            <td>Adds the right-click "Extract tables with SheetSnap" shortcut to open the Side Panel.</td>
+          </tr>
+        </tbody>
+      </table>
+
+      <h2>5. Chrome Web Store Limited Use Disclosure</h2>
+      <p>SheetSnap's use of information accessed via browser APIs adheres to the Chrome Web Store User Data Policy, including the Limited Use requirements. We never sell or transfer user data to third parties, never use data for advertising or creditworthiness, and never access or transmit webpage data outside the user-initiated local export workflow.</p>
+
+      <h2>6. Children's Privacy</h2>
+      <p>SheetSnap is a general productivity tool and is not directed to children under 13. We do not knowingly collect personal information from children.</p>
+
+      <h2>7. Changes &amp; Contact</h2>
+      <p>If we update this Privacy Policy, we will post the revised version on this page with an updated effective date. For questions, privacy requests, or support, email <a href="mailto:rodriguezmark321@outlook.com">rodriguezmark321@outlook.com</a>.</p>
+    </div>
+  </main>
+
+  <footer>
+    <div class="wrap footer-inner">
+      <div>&copy; 2026 SheetSnap.</div>
+      <div class="footer-links">
+        <a href="index.html">Home</a>
+        <a href="terms.html">Terms &amp; Refunds</a>
+        <a href="mailto:rodriguezmark321@outlook.com">Support</a>
+      </div>
+    </div>
+  </footer>
+</body>
+</html>
